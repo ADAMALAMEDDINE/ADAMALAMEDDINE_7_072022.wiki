@@ -11,7 +11,7 @@ touch .env
 ```
 ### .env file content must look like :
 ```
-SERVER_PORT=<port number of your choice>
+SERVER_PORT=<port number of your choice, 3001 for my project>
 DB_NAME=<same db name as the one you created in mysql>
 DB_USER=<one of your mysql accounts id>
 DB_PASS=<your mysql account password>
